@@ -10,6 +10,18 @@ let Inventory = [                                       //Created Arrray
 //Summary of products
 Inventory.forEach(obj => console.log(`${obj.sku}\t|\t${obj.name}\t|\t${obj.price}\t|\t${obj.stock}`))
 
+//Addition/Removal of Hats
+
+console.log(Inventory.push("Hats"))
+console.log(Inventory)
+console.log(Inventory.pop())
+
+//Sale on Socks
+let sockSale = Inventory.price (s => s * .90)
+
+
+
+
 
 
 
